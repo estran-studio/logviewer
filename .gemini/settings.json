@@ -4,8 +4,7 @@
       "command": "./build/logviewer",
       "args": ["mcp", "-c", "./config.yaml"],
       "cwd": "./",
-      "timeout": 30000,
-      "trust": true
+      "timeout": 30000
     }
   }
 }
